@@ -4,7 +4,7 @@
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 */
 
-include { PREPROCESSING               } from '../subworkflows/local/preprocessing/main'
+//include { PREPROCESSING               } from '../subworkflows/local/preprocessing/main'
 include { GENOME_ASSEMBLY             } from '../subworkflows/local/genome_assembly/main'
 include { GENOME_ASSEMBLY_MERGED      } from '../subworkflows/local/genome_assembly_merged/main'
 include { SELECT_BEST_ASSEMBLY_AND_QC } from '../subworkflows/local/select_best_assembly_and_qc/main'
